@@ -1,0 +1,12 @@
+id: ambient_labs:ambient_light_simple
+version: 1.0.0
+name: Ambient Light Simple
+description: Reads an ambient light sensor and reports illuminance in lux with a dark/bright state. No container and no variables.
+category: miscellaneous
+author: Dario Sammaruga
+author_handle: dsammaruga
+brick_repo: https://github.com/dsammaruga/ambient-light-simple-brick
+license: MPL-2.0
+min_app_cli: 0.14.0
+icon: 💡
+supported_boards: [unoq, ventunoq]

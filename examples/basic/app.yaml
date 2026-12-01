@@ -1,0 +1,6 @@
+name: Ambient Light Simple basic
+description: Prints simulated illuminance readings from the Ambient Light Simple brick.
+icon: 💡
+ports: []
+bricks:
+- ambient_labs:ambient_light_simple
