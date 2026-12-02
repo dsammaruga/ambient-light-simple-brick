@@ -1,5 +1,5 @@
 id: ambient_labs:ambient_light_simple
-version: 1.0.0
+version: 1.0.1
 name: Ambient Light Simple
 description: Reads an ambient light sensor and reports illuminance in lux with a dark/bright state. No container and no variables.
 category: miscellaneous
