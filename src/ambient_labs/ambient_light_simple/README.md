@@ -19,7 +19,7 @@ The Ambient Light Simple Brick allows you to:
 
 ```python
 from arduino.app_utils import App
-from ambient_light_simple import AmbientLightSimple
+from ambient_labs.ambient_light_simple import AmbientLightSimple
 
 def on_reading(reading):
     print(f"{reading['lux']} lux -> {reading['state']}")
